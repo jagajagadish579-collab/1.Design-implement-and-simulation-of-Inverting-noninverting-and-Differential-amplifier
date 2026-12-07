@@ -14,25 +14,6 @@ S.No	Name of the Apparatus	Range	Quantity
 7.	Connecting wires and probes	As required	
 8.  LT SPICE software
 
-**THEORY:**
-Op-amp in open-loop configuration has a very few application because of its enormous open-loop gain. Controlled gain can be can be achieved by taking a part of output signal to the input with the help of feedback. This is called as Closed- Loop Configuration. The three basic types of closed-loop amplifier configuration are:
-1.	Inverting amplifier.
-2.	Non-inverting amplifier.
-3.	Differential amplifier.
-The entire configuration can be operated with either AC or DC input.
-
-**INVERTING AMPLIFIER:**
-This is the most widely used op-amp. Here, the output voltage Vo is feedback to the inverting input terminal through the Rf – R1 network. The negative sign in gain indicates the phase shift of 180ο.
-The circuit closed-loop voltage gain is Avcl= -RF / R1
-
-**NON - INVERTING AMPLIFIER:**
-If signal is applied to the non-inverting input terminal of op-amp without inverting the input signal such a circuit is called non-inverting amplifier. Here the output is feedback to the inverting input terminal. The phase shift of input signal does not occur in non-inverting terminal.
-The circuit closed-loop voltage gain is ACL = 1 + ( RF / R1)
-
-**DIFFERENTIAL AMPLIFIER**
-A circuit that amplifies that amplifies the difference between two input signals is called as differential amplifier. It is useful in instrumentation amplifier. If the two input signals are the same, the output should be zero. Differential amplifier with a single op-amp has the exact gain of an inverting amplifier and it is given as
-𝐴	= 	𝑉𝑜/(V2-V1) = −𝑅𝑓/R1
-
 **DESIGN:**
 
 **Inverting amplifier:**
@@ -52,71 +33,24 @@ A circuit that amplifies that amplifies the difference between two input signals
 Take  A = 10
  Rf =10 R1
 Choose R1 = 1kΩ, Rf=10kΩ
-
-**PROCEDURE:**
-**Inverting and Non-inverting amplifier:**
-1.	Select R1 as a constant value and choose a value of Rf.
-2.	Connect the circuit as per as the circuit diagram.
-3.	Apply the constant amplitude input voltage to the circuit.
-4.	Measure the output voltage amplitude for different value of V1 from DSO.
-5.	Calculate the practical Voltage for different value of V1& compare it with theoretical output.
-6.	Practical gain & theoretical voltage should be approximately equal.
-7.	Plot the graph of the input wave versus output wave for any one practical case.
-   
-** Differential amplifier:**
-1.	Select the value of R1, R2, R3 & Rf such that R1=R2 and R3=Rf.
-2.	Connect the circuit as per as the circuit diagram.
-3.	Provide constant input voltage Vin1 to Non-inverting terminal of op-amp through R1 & constant input voltage Vin2 to inverting terminal of op-amp through R2.
-4.	Measure the output voltage using DSO.
-5.	Calculate the theoretical Vo and compare it with practical Vo.
-6.	Practical output & theoretical calculation should be approximately equal.
-7.	Plot the graph of the input wave versus output wave for any one practical case.
  
 **PIN DIAGRAM:**
-
-**INVERTING AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
-
-
-  **MODEL GRAPH:**
-
-
-  **TABULATION:**
- 
-
-**MODEL CALCULATION:**
-
-**NON INVERTING AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
-
-
-  **MODEL GRAPH:**
-
-
-  **TABULATION:**
-
-  **DIFFERENTIAL AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
-
-
-  **MODEL GRAPH:**
-
-
-  **TABULATION:**
-
-**LT-SPICE Tool:PROCEDURE:**
-•	Double click on LT-Spice icon.
-•	New schematic window open.
-•	Pick and paste the required component from the library and draw the circuit diagram .
-•	Complete the connection.
-•	Save the file by giving file name.
-•	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
-•	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
- 
-  **LT SPICE**
-  **CIRCUIT and Waveform**
-  
-
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f43657cb-a05c-4734-aeb5-e9a71a150e0e" />
+**MODEL GRAPH:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/385447ca-5699-4b56-8cc3-199f4bf40c8b" />
+**INVERTING AMPLIFIER,NON INVERTING AMPLIFIER:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e6454198-659c-4ee1-a14b-0c6193262ee1" />
+**MODEL GRAPH,OUTPUT:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d797abb8-b00c-454e-80b7-6165aec2ac4b" />
+<img width="987" height="1280" alt="image" src="https://github.com/user-attachments/assets/fed9ed29-577c-48ec-b8cf-8a5a047b0c91" />
+**DIFFERENTIAL AMPLIFIER,CALCULATION:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4e3a37c1-c2ce-443e-a4fb-d384985c0be8" />
+**MODEL GRAPH,OUTPUT:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/ea9d9cae-b6cc-4f9c-9c27-6e32706c8743" />
+<img width="656" height="868" alt="image" src="https://github.com/user-attachments/assets/fb83dcec-fb79-40dd-8f60-2caeffe51131" />
+**MODEL GRAPH,OUTPUT:** 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d86c63f6-bcd5-4144-a100-74680f60aa96" />
+<img width="612" height="768" alt="image" src="https://github.com/user-attachments/assets/618bb731-6a91-483e-bfb6-34cd0c6cffca" />
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
  
