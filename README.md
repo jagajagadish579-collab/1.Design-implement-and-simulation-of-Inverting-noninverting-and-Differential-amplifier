@@ -51,6 +51,9 @@ Choose R1 = 1kΩ, Rf=10kΩ
 **MODEL GRAPH,OUTPUT:** 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d86c63f6-bcd5-4144-a100-74680f60aa96" />
 <img width="612" height="768" alt="image" src="https://github.com/user-attachments/assets/618bb731-6a91-483e-bfb6-34cd0c6cffca" />
+
+
+
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
  
